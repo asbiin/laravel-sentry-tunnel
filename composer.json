@@ -27,7 +27,7 @@
         "thecodingmachine/safe": "^2.5 || ^3.0"
     },
     "require-dev": {
-        "guzzlehttp/guzzle": "^7.8",
+        "guzzlehttp/guzzle": "^7.8 || ^8.0",
         "larastan/larastan": "^2.8 || ^3.0",
         "laravel/pint": "^1.14",
         "orchestra/testbench": "^9.0 || ^10.0 || ^11.0",
